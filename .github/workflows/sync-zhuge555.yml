@@ -1,0 +1,42 @@
+name: Sync zhuge555 plugins
+
+on:
+  schedule:
+    - cron: "0 19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-zhuge555-upstream
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out destination repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Fetch upstream repository
+        run: git clone --depth 1 https://github.com/zhuge555/idj-plugins.git "$RUNNER_TEMP/idj-plugins"
+
+      - name: Update isolated folder
+        run: |
+          mkdir -p zhuge555
+          rsync -a --delete --exclude='.git' "$RUNNER_TEMP/idj-plugins/" zhuge555/
+
+      - name: Commit and push folder updates
+        run: |
+          git add --all --force -- zhuge555
+          if git diff --cached --quiet; then
+            echo "zhuge555 is already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync zhuge555 plugins from upstream"
+          git push origin HEAD:main
