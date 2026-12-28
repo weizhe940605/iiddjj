@@ -1,0 +1,1895 @@
+{
+  "name": "诸葛超 i短剧插件订阅源",
+  "plugins": [
+    {
+      "id": "com.idj.ext.18av",
+      "name": "18AV",
+      "version": "1.0.19",
+      "type": "video",
+      "adult": false,
+      "description": "18AV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/18AV-com.idj.ext.18av-1.0.19.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.18jav",
+      "name": "18JAV",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": false,
+      "description": "18JAV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/18JAV-com.idj.ext.18jav-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.ai2026",
+      "name": "2026短剧",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "2026短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/2026%E7%9F%AD%E5%89%A7-com.idj.ext.ai2026-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.ai2048",
+      "name": "2048AI",
+      "version": "1.0.17",
+      "type": "video",
+      "adult": false,
+      "description": "2048AI",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/2048AI-com.idj.ext.ai2048-1.0.17.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.321av",
+      "name": "321AV",
+      "version": "1.0.18",
+      "type": "video",
+      "adult": false,
+      "description": "321AV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/321AV-com.idj.bundled.321av-1.0.18.idjplugin"
+    },
+    {
+      "id": "com.eric.idj.4kvm",
+      "name": "4KVM",
+      "version": "1.0.17",
+      "type": "video",
+      "adult": false,
+      "description": "4KVM",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/4KVM-com.eric.idj.4kvm-1.0.17.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.ai4k",
+      "name": "4K短剧",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "4K短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/4K%E7%9F%AD%E5%89%A7-com.idj.ext.ai4k-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.chigua51",
+      "name": "51吃瓜",
+      "version": "1.0.9",
+      "type": "video",
+      "adult": false,
+      "description": "51吃瓜",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/51%E5%90%83%E7%93%9C-com.idj.bundled.chigua51-1.0.9.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.51duanju",
+      "name": "51短剧",
+      "version": "1.0.26",
+      "type": "video",
+      "adult": false,
+      "description": "51短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/51%E7%9F%AD%E5%89%A7-com.idj.bundled.51duanju-1.0.26.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.heiliao51",
+      "name": "51黑料",
+      "version": "1.0.17",
+      "type": "video",
+      "adult": false,
+      "description": "51黑料",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/51%E9%BB%91%E6%96%99-com.idj.bundled.heiliao51-1.0.17.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.57duanju",
+      "name": "57短剧",
+      "version": "1.0.23",
+      "type": "video",
+      "adult": false,
+      "description": "57短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/57%E7%9F%AD%E5%89%A7-com.idj.bundled.57duanju-1.0.23.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.591av",
+      "name": "591AV",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "591AV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/591AV-com.idj.ext.591av-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.5lxtv",
+      "name": "5LXTV",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": false,
+      "description": "5LXTV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/5LXTV-com.idj.ext.5lxtv-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.dj69",
+      "name": "69短剧",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "69短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/69%E7%9F%AD%E5%89%A7-com.idj.ext.dj69-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.6chua",
+      "name": "6chua",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "6chua",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/6chua-com.idj.bundled.6chua-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.911bl",
+      "name": "911爆料",
+      "version": "1.0.24",
+      "type": "video",
+      "adult": false,
+      "description": "911爆料",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/911%E7%88%86%E6%96%99-com.idj.911bl-1.0.24.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.91porn",
+      "name": "91Porn",
+      "version": "1.0.32",
+      "type": "video",
+      "adult": false,
+      "description": "91Porn",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/91Porn-com.idj.bundled.91porn-1.0.32.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.91duanju",
+      "name": "91短剧",
+      "version": "1.0.33",
+      "type": "video",
+      "adult": false,
+      "description": "91短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/91%E7%9F%AD%E5%89%A7-com.idj.bundled.91duanju-1.0.33.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.kanqiu9580",
+      "name": "9580看球",
+      "version": "1.0.5",
+      "type": "video",
+      "adult": false,
+      "description": "9580看球",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/9580%E7%9C%8B%E7%90%83-com.idj.ext.kanqiu9580-1.0.5.idjplugin"
+    },
+    {
+      "id": "com.idj.tang98",
+      "name": "98堂",
+      "version": "1.0.11",
+      "type": "video",
+      "adult": false,
+      "description": "98堂",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/98%E5%A0%82-com.idj.tang98-1.0.11.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.xs99",
+      "name": "99小说",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "99小说",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/99%E5%B0%8F%E8%AF%B4-com.idj.bundled.xs99-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.avtoday",
+      "name": "AV Today",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "AV Today",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/AV%20Today-com.idj.ext.avtoday-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.avtop10",
+      "name": "AVTop10",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "AVTop10",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/AVTop10-com.idj.ext.avtop10-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.avbigplat",
+      "name": "AV大平台",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "AV大平台",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/AV%E5%A4%A7%E5%B9%B3%E5%8F%B0-com.idj.ext.avbigplat-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.avyanjiuyuan",
+      "name": "AV研究院",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "AV研究院",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/AV%E7%A0%94%E7%A9%B6%E9%99%A2-com.idj.ext.avyanjiuyuan-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.aipornx",
+      "name": "AiPorn",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "AiPorn",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/AiPorn-com.idj.ext.aipornx-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.avple",
+      "name": "Avple",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "Avple",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/Avple-com.idj.ext.avple-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.canovel",
+      "name": "CA情色小说",
+      "version": "1.0.4",
+      "type": "video",
+      "adult": false,
+      "description": "CA情色小说",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/CA%E6%83%85%E8%89%B2%E5%B0%8F%E8%AF%B4-com.idj.canovel-1.0.4.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.cableav",
+      "name": "CableAV",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "CableAV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/CableAV-com.idj.ext.cableav-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.dsav",
+      "name": "DSAV",
+      "version": "1.0.18",
+      "type": "video",
+      "adult": false,
+      "description": "DSAV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/DSAV-com.idj.ext.dsav-1.0.18.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.eporner",
+      "name": "Eporner",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "Eporner",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/Eporner-com.idj.ext.eporner-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.getav",
+      "name": "GetAV",
+      "version": "1.0.5",
+      "type": "video",
+      "adult": false,
+      "description": "GetAV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/GetAV-com.idj.getav-1.0.5.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.hanime1",
+      "name": "Hanime1",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "Hanime1",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/Hanime1-com.idj.ext.hanime1-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.hohoj",
+      "name": "HoHo",
+      "version": "1.0.17",
+      "type": "video",
+      "adult": false,
+      "description": "HoHo",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/HoHo-com.idj.bundled.hohoj-1.0.17.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.insav",
+      "name": "INSAV",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "INSAV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/INSAV-com.idj.ext.insav-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.jav777",
+      "name": "JAV777",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "JAV777",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/JAV777-com.idj.ext.jav777-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.javday",
+      "name": "JAVDAY",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "JAVDAY",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/JAVDAY-com.idj.ext.javday-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.javhd",
+      "name": "JAVHD",
+      "version": "1.0.17",
+      "type": "video",
+      "adult": false,
+      "description": "JAVHD",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/JAVHD-com.idj.bundled.javhd-1.0.17.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.jable",
+      "name": "Jable",
+      "version": "1.0.19",
+      "type": "video",
+      "adult": false,
+      "description": "Jable",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/Jable-com.idj.ext.jable-1.0.19.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.javtiful",
+      "name": "JavTiful",
+      "version": "1.7.15",
+      "type": "video",
+      "adult": false,
+      "description": "JavTiful",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/JavTiful-com.idj.ext.javtiful-1.7.15.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.javmix",
+      "name": "Javmix",
+      "version": "1.0.15",
+      "type": "video",
+      "adult": false,
+      "description": "Javmix",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/Javmix-com.idj.ext.javmix-1.0.15.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.javzw",
+      "name": "Jav中文",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "Jav中文",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/Jav%E4%B8%AD%E6%96%87-com.idj.ext.javzw-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.kanav",
+      "name": "KanAV",
+      "version": "1.0.17",
+      "type": "video",
+      "adult": false,
+      "description": "KanAV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/KanAV-com.idj.ext.kanav-1.0.17.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.kissjav",
+      "name": "KissJAV",
+      "version": "1.0.15",
+      "type": "video",
+      "adult": false,
+      "description": "KissJAV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/KissJAV-com.idj.ext.kissjav-1.0.15.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.memojav",
+      "name": "MemoJav",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "MemoJav",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/MemoJav-com.idj.ext.memojav-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.missav",
+      "name": "MissAV",
+      "version": "1.0.15",
+      "type": "video",
+      "adult": false,
+      "description": "MissAV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/MissAV-com.idj.ext.missav-1.0.15.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.missavt",
+      "name": "MissAVt",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "MissAVt",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/MissAVt-com.idj.ext.missavt-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.nuditok",
+      "name": "NudiTok",
+      "version": "1.0.4",
+      "type": "video",
+      "adult": false,
+      "description": "NudiTok",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/NudiTok-com.idj.bundled.nuditok-1.0.4.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.pornhub",
+      "name": "Pornhub",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "Pornhub",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/Pornhub-com.idj.ext.pornhub-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.iduanju.music.qq",
+      "name": "QQ 音乐",
+      "version": "1.0.17",
+      "type": "video",
+      "adult": false,
+      "description": "QQ 音乐",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/QQ%20%E9%9F%B3%E4%B9%90-com.iduanju.music.qq-1.0.17.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.ssis",
+      "name": "SSIS1",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "SSIS1",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/SSIS1-com.idj.bundled.ssis-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.supjav",
+      "name": "SupJav",
+      "version": "1.2.15",
+      "type": "video",
+      "adult": false,
+      "description": "SupJav",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/SupJav-com.idj.ext.supjav-1.2.15.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.taiav",
+      "name": "TaiAV",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "TaiAV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/TaiAV-com.idj.ext.taiav-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.topjav",
+      "name": "TopJAV",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "TopJAV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/TopJAV-com.idj.ext.topjav-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.vjav",
+      "name": "VJAV",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "VJAV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/VJAV-com.idj.bundled.vjav-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.wowxxx",
+      "name": "WOWXXX",
+      "version": "1.2.13",
+      "type": "video",
+      "adult": false,
+      "description": "WOWXXX",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/WOWXXX-com.idj.bundled.wowxxx-1.2.13.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.whos",
+      "name": "Whos.tv",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "Whos.tv",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/Whos.tv-com.idj.bundled.whos-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.xmorex",
+      "name": "XMoreX",
+      "version": "1.0.11",
+      "type": "video",
+      "adult": false,
+      "description": "XMoreX",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/XMoreX-com.idj.xmorex-1.0.11.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.xnxx",
+      "name": "XNXX",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "XNXX",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/XNXX-com.idj.ext.xnxx-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.xszav",
+      "name": "XSZAV",
+      "version": "1.0.1",
+      "type": "video",
+      "adult": false,
+      "description": "XSZAV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/XSZAV-com.idj.xszav-1.0.1.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.xvideos",
+      "name": "XVideos",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "XVideos",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/XVideos-com.idj.ext.xvideos-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.yyduanju",
+      "name": "YY短剧",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "YY短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/YY%E7%9F%AD%E5%89%A7-com.idj.bundled.yyduanju-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.zrfme",
+      "name": "ZRF聚合",
+      "version": "1.0.17",
+      "type": "video",
+      "adult": false,
+      "description": "ZRF聚合",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/ZRF%E8%81%9A%E5%90%88-com.idj.bundled.zrfme-1.0.17.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.av6k",
+      "name": "av6k",
+      "version": "1.0.4",
+      "type": "video",
+      "adult": false,
+      "description": "av6k",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/av6k-com.idj.ext.av6k-1.0.4.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.utv8",
+      "name": "utv8",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "utv8",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/utv8-com.idj.ext.utv8-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.xbookcn",
+      "name": "xbook小说",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "xbook小说",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/xbook%E5%B0%8F%E8%AF%B4-com.idj.bundled.xbookcn-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.qmdj",
+      "name": "七猫短剧",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "七猫短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E4%B8%83%E7%8C%AB%E7%9F%AD%E5%89%A7-com.idj.ext.qmdj-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.yunboduanju",
+      "name": "云播短剧",
+      "version": "1.0.5",
+      "type": "video",
+      "adult": false,
+      "description": "云播短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E4%BA%91%E6%92%AD%E7%9F%AD%E5%89%A7-com.idj.bundled.yunboduanju-1.0.5.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.ppp",
+      "name": "亚洲素人",
+      "version": "1.0.18",
+      "type": "video",
+      "adult": false,
+      "description": "亚洲素人",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E4%BA%9A%E6%B4%B2%E7%B4%A0%E4%BA%BA-com.idj.bundled.ppp-1.0.18.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.renqitouqing",
+      "name": "人妻偷情",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "人妻偷情",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E4%BA%BA%E5%A6%BB%E5%81%B7%E6%83%85-com.idj.ext.renqitouqing-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.yiren",
+      "name": "伊人AV",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "伊人AV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E4%BC%8A%E4%BA%BAAV-com.idj.ext.yiren-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.iduanju.music.catalog",
+      "name": "全平台音乐目录（洛雪伴侣）",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "全平台音乐目录（洛雪伴侣）",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%85%A8%E5%B9%B3%E5%8F%B0%E9%9F%B3%E4%B9%90%E7%9B%AE%E5%BD%95%EF%BC%88%E6%B4%9B%E9%9B%AA%E4%BC%B4%E4%BE%A3%EF%BC%89-com.iduanju.music.catalog-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.yangshengbtv",
+      "name": "养生BTV",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "养生BTV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%85%BB%E7%94%9FBTV-com.idj.ext.yangshengbtv-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.fenghuang",
+      "name": "凤凰短剧",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "凤凰短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%87%A4%E5%87%B0%E7%9F%AD%E5%89%A7-com.idj.bundled.fenghuang-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.huangju",
+      "name": "剧果",
+      "version": "1.0.17",
+      "type": "video",
+      "adult": false,
+      "description": "剧果",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%89%A7%E6%9E%9C-com.idj.ext.huangju-1.0.17.idjplugin"
+    },
+    {
+      "id": "com.iduanju.video.kanju.adult",
+      "name": "午夜剧场",
+      "version": "1.0.4",
+      "type": "video",
+      "adult": false,
+      "description": "午夜剧场",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%8D%88%E5%A4%9C%E5%89%A7%E5%9C%BA-com.iduanju.video.kanju.adult-1.0.4.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.hudie",
+      "name": "南瓜影视",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "南瓜影视",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%8D%97%E7%93%9C%E5%BD%B1%E8%A7%86-com.idj.bundled.hudie-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.hanxiucao",
+      "name": "含羞草",
+      "version": "1.1.12",
+      "type": "video",
+      "adult": false,
+      "description": "含羞草",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%90%AB%E7%BE%9E%E8%8D%89-com.idj.bundled.hanxiucao-1.1.12.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.gulugulu",
+      "name": "咕噜咕噜",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": false,
+      "description": "咕噜咕噜",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%92%95%E5%99%9C%E5%92%95%E5%99%9C-com.idj.ext.gulugulu-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.kafeizhibo",
+      "name": "咖啡体育",
+      "version": "1.0.23",
+      "type": "video",
+      "adult": false,
+      "description": "咖啡体育",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%92%96%E5%95%A1%E4%BD%93%E8%82%B2-com.idj.bundled.kafeizhibo-1.0.23.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.xifan",
+      "name": "喜番短剧",
+      "version": "1.0.19",
+      "type": "video",
+      "adult": false,
+      "description": "喜番短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%96%9C%E7%95%AA%E7%9F%AD%E5%89%A7-com.idj.bundled.xifan-1.0.19.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.sihu4hu",
+      "name": "四虎",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "四虎",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%9B%9B%E8%99%8E-com.idj.ext.sihu4hu-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.weiguan",
+      "name": "围观短剧",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": false,
+      "description": "围观短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%9B%B4%E8%A7%82%E7%9F%AD%E5%89%A7-com.idj.bundled.weiguan-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.guochanjuhe",
+      "name": "国产聚合",
+      "version": "1.0.4",
+      "type": "video",
+      "adult": false,
+      "description": "国产聚合",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%9B%BD%E4%BA%A7%E8%81%9A%E5%90%88-com.idj.ext.guochanjuhe-1.0.4.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.waimaiyuans",
+      "name": "外卖媛AV",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "外卖媛AV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A4%96%E5%8D%96%E5%AA%9BAV-com.idj.bundled.waimaiyuans-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.hongguo",
+      "name": "多多红果",
+      "version": "1.1.29",
+      "type": "video",
+      "adult": false,
+      "description": "多多红果",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A4%9A%E5%A4%9A%E7%BA%A2%E6%9E%9C-com.idj.bundled.hongguo-1.1.29.idjplugin"
+    },
+    {
+      "id": "com.idj.duozhushou",
+      "name": "多多订阅助手",
+      "version": "1.0.1",
+      "type": "video",
+      "adult": false,
+      "description": "多多订阅助手",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A4%9A%E5%A4%9A%E8%AE%A2%E9%98%85%E5%8A%A9%E6%89%8B-com.idj.duozhushou-1.0.1.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.duodu",
+      "name": "多读短剧",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "多读短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A4%9A%E8%AF%BB%E7%9F%AD%E5%89%A7-com.idj.bundled.duodu-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.yesheai",
+      "name": "夜社短剧",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "夜社短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A4%9C%E7%A4%BE%E7%9F%AD%E5%89%A7-com.idj.ext.yesheai-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.dage",
+      "name": "大哥视频",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "大哥视频",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A4%A7%E5%93%A5%E8%A7%86%E9%A2%91-com.idj.ext.dage-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.javmenu",
+      "name": "女优大全",
+      "version": "1.0.17",
+      "type": "video",
+      "adult": false,
+      "description": "女优大全",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A5%B3%E4%BC%98%E5%A4%A7%E5%85%A8-com.idj.ext.javmenu-1.0.17.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.haolaiwu",
+      "name": "好莱污",
+      "version": "1.1.4",
+      "type": "video",
+      "adult": false,
+      "description": "好莱污",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A5%BD%E8%8E%B1%E6%B1%A1-com.idj.ext.haolaiwu-1.1.4.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.fuchou",
+      "name": "妇愁者联盟",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "妇愁者联盟",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A6%87%E6%84%81%E8%80%85%E8%81%94%E7%9B%9F-com.idj.ext.fuchou-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.qiyoushe",
+      "name": "妻友社",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "妻友社",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A6%BB%E5%8F%8B%E7%A4%BE-com.idj.bundled.qiyoushe-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.xiaotang",
+      "name": "小唐短剧",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "小唐短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B0%8F%E5%94%90%E7%9F%AD%E5%89%A7-com.idj.bundled.xiaotang-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.xiaolu4k",
+      "name": "小鹿4K",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "小鹿4K",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B0%8F%E9%B9%BF4K-com.idj.ext.xiaolu4k-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.xiaohuangshu",
+      "name": "小黄书",
+      "version": "1.0.1",
+      "type": "video",
+      "adult": false,
+      "description": "小黄书",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B0%8F%E9%BB%84%E4%B9%A6-com.idj.ext.xiaohuangshu-1.0.1.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.xchinavideo",
+      "name": "小黄书视频",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": false,
+      "description": "小黄书视频",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B0%8F%E9%BB%84%E4%B9%A6%E8%A7%86%E9%A2%91-com.idj.ext.xchinavideo-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.xiaohuangya",
+      "name": "小黄鸭",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "小黄鸭",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B0%8F%E9%BB%84%E9%B8%AD-com.idj.bundled.xiaohuangya-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.shaofu",
+      "name": "少妇短剧AV",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "少妇短剧AV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B0%91%E5%A6%87%E7%9F%AD%E5%89%A7AV-com.idj.ext.shaofu-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.dsd",
+      "name": "帝果",
+      "version": "1.1.16",
+      "type": "video",
+      "adult": false,
+      "description": "帝果",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B8%9D%E6%9E%9C-com.idj.ext.dsd-1.1.16.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.xuniangge",
+      "name": "徐娘阁",
+      "version": "1.0.1",
+      "type": "video",
+      "adult": false,
+      "description": "徐娘阁",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%BE%90%E5%A8%98%E9%98%81-com.idj.ext.xuniangge-1.0.1.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.kuaigan",
+      "name": "快感研究所",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "快感研究所",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%BF%AB%E6%84%9F%E7%A0%94%E7%A9%B6%E6%89%80-com.idj.bundled.kuaigan-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.xiaokonglong",
+      "name": "恐龙短剧",
+      "version": "1.0.15",
+      "type": "video",
+      "adult": false,
+      "description": "恐龙短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%81%90%E9%BE%99%E7%9F%AD%E5%89%A7-com.idj.bundled.xiaokonglong-1.0.15.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.qingseduanju",
+      "name": "情色短剧",
+      "version": "1.1.1",
+      "type": "video",
+      "adult": false,
+      "description": "情色短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%83%85%E8%89%B2%E7%9F%AD%E5%89%A7-com.idj.ext.qingseduanju-1.1.1.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.douyinship",
+      "name": "抖阴视频",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "抖阴视频",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%8A%96%E9%98%B4%E8%A7%86%E9%A2%91-com.idj.bundled.douyinship-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.iduanju.video.thdh",
+      "name": "探花视频",
+      "version": "1.0.18",
+      "type": "video",
+      "adult": false,
+      "description": "探花视频",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%8E%A2%E8%8A%B1%E8%A7%86%E9%A2%91-com.iduanju.video.thdh-1.0.18.idjplugin"
+    },
+    {
+      "id": "local.minis.idj.banshanren.preview",
+      "name": "搬山人小说",
+      "version": "1.0.5",
+      "type": "video",
+      "adult": false,
+      "description": "搬山人小说",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%90%AC%E5%B1%B1%E4%BA%BA%E5%B0%8F%E8%AF%B4-local.minis.idj.banshanren.preview-1.0.5.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.jav380",
+      "name": "无码JAV",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "无码JAV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%97%A0%E7%A0%81JAV-com.idj.ext.jav380-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.javmap",
+      "name": "日本AV大全",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "日本AV大全",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%97%A5%E6%9C%ACAV%E5%A4%A7%E5%85%A8-com.idj.ext.javmap-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.xingya",
+      "name": "星芽",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": false,
+      "description": "星芽",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%98%9F%E8%8A%BD-com.idj.ext.xingya-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.yuese",
+      "name": "月色视频",
+      "version": "1.0.5",
+      "type": "video",
+      "adult": false,
+      "description": "月色视频",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%9C%88%E8%89%B2%E8%A7%86%E9%A2%91-com.idj.bundled.yuese-1.0.5.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.youliao",
+      "name": "有料视频",
+      "version": "1.1.12",
+      "type": "video",
+      "adult": false,
+      "description": "有料视频",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%9C%89%E6%96%99%E8%A7%86%E9%A2%91-com.idj.bundled.youliao-1.1.12.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.xingseba",
+      "name": "杏色吧",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": false,
+      "description": "杏色吧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%9D%8F%E8%89%B2%E5%90%A7-com.idj.bundled.xingseba-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.guoguo",
+      "name": "果果短剧",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "果果短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%9E%9C%E6%9E%9C%E7%9F%AD%E5%89%A7-com.idj.bundled.guoguo-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.youzidj",
+      "name": "柚子短剧",
+      "version": "2.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "柚子短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%9F%9A%E5%AD%90%E7%9F%AD%E5%89%A7-com.idj.bundled.youzidj-2.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.mengying",
+      "name": "梦影资源",
+      "version": "1.0.1",
+      "type": "video",
+      "adult": false,
+      "description": "梦影资源",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%A2%A6%E5%BD%B1%E8%B5%84%E6%BA%90-com.idj.mengying-1.0.1.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.chengzidj",
+      "name": "橙子短剧",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": false,
+      "description": "橙子短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%A9%99%E5%AD%90%E7%9F%AD%E5%89%A7-com.idj.ext.chengzidj-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.chengguo",
+      "name": "橙果短剧",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "橙果短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%A9%99%E6%9E%9C%E7%9F%AD%E5%89%A7-com.idj.ext.chengguo-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.goodav17",
+      "name": "正妹AV",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "正妹AV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%AD%A3%E5%A6%B9AV-com.idj.ext.goodav17-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.shuiguopai",
+      "name": "水果派",
+      "version": "1.1.18",
+      "type": "video",
+      "adult": false,
+      "description": "水果派",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B0%B4%E6%9E%9C%E6%B4%BE-com.idj.ext.shuiguopai-1.1.18.idjplugin"
+    },
+    {
+      "id": "com.idj.tangyuandj",
+      "name": "汤圆短剧",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "汤圆短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B1%A4%E5%9C%86%E7%9F%AD%E5%89%A7-com.idj.tangyuandj-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.tangtoutiao",
+      "name": "汤头条",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "汤头条",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B1%A4%E5%A4%B4%E6%9D%A1-com.idj.bundled.tangtoutiao-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.noyboiwy",
+      "name": "汽水短剧",
+      "version": "1.0.23",
+      "type": "video",
+      "adult": false,
+      "description": "汽水短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B1%BD%E6%B0%B4%E7%9F%AD%E5%89%A7-com.idj.bundled.noyboiwy-1.0.23.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.hmav",
+      "name": "河马AV",
+      "version": "1.0.6",
+      "type": "video",
+      "adult": false,
+      "description": "河马AV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B2%B3%E9%A9%ACAV-com.idj.ext.hmav-1.0.6.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.hema",
+      "name": "河马剧场",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "河马剧场",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B2%B3%E9%A9%AC%E5%89%A7%E5%9C%BA-com.idj.bundled.hema-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.bulun",
+      "name": "海角乱伦",
+      "version": "1.0.20",
+      "type": "video",
+      "adult": false,
+      "description": "海角乱伦",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B5%B7%E8%A7%92%E4%B9%B1%E4%BC%A6-com.idj.bundled.bulun-1.0.20.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.shenye",
+      "name": "深夜短剧",
+      "version": "1.0.23",
+      "type": "video",
+      "adult": false,
+      "description": "深夜短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B7%B1%E5%A4%9C%E7%9F%AD%E5%89%A7-com.idj.bundled.shenye-1.0.23.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.qingwife",
+      "name": "清纯人妻",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": false,
+      "description": "清纯人妻",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B8%85%E7%BA%AF%E4%BA%BA%E5%A6%BB-com.idj.ext.qingwife-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.chaoliu",
+      "name": "潮流AV",
+      "version": "1.3.19",
+      "type": "video",
+      "adult": false,
+      "description": "潮流AV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%BD%AE%E6%B5%81AV-com.idj.ext.chaoliu-1.3.19.idjplugin"
+    },
+    {
+      "id": "com.zaka.qqmanju",
+      "name": "火龙漫剧",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "火龙漫剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%81%AB%E9%BE%99%E6%BC%AB%E5%89%A7-com.zaka.qqmanju-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.relang66",
+      "name": "热浪短剧",
+      "version": "1.0.5",
+      "type": "video",
+      "adult": false,
+      "description": "热浪短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%83%AD%E6%B5%AA%E7%9F%AD%E5%89%A7-com.idj.ext.relang66-1.0.5.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.shunvhui",
+      "name": "熟女汇",
+      "version": "1.0.5",
+      "type": "video",
+      "adult": false,
+      "description": "熟女汇",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%86%9F%E5%A5%B3%E6%B1%87-com.idj.ext.shunvhui-1.0.5.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.shufu",
+      "name": "熟妇天堂",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "熟妇天堂",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%86%9F%E5%A6%87%E5%A4%A9%E5%A0%82-com.idj.bundled.shufu-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.alicesw.new",
+      "name": "爱丽丝书屋",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "爱丽丝书屋",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%88%B1%E4%B8%BD%E4%B8%9D%E4%B9%A6%E5%B1%8B-com.idj.alicesw.new-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.aiguo",
+      "name": "爱果短剧",
+      "version": "1.0.26",
+      "type": "video",
+      "adult": false,
+      "description": "爱果短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%88%B1%E6%9E%9C%E7%9F%AD%E5%89%A7-com.idj.ext.aiguo-1.0.26.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.avjb",
+      "name": "爱薇社区",
+      "version": "1.0.15",
+      "type": "video",
+      "adult": false,
+      "description": "爱薇社区",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%88%B1%E8%96%87%E7%A4%BE%E5%8C%BA-com.idj.bundled.avjb-1.0.15.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.aida3",
+      "name": "爱豆",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "爱豆",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%88%B1%E8%B1%86-com.idj.ext.aida3-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.piandi4k",
+      "name": "片帝4K",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "片帝4K",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%89%87%E5%B8%9D4K-com.idj.ext.piandi4k-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.idj.niuniu",
+      "name": "牛牛视频",
+      "version": "1.0.10",
+      "type": "video",
+      "adult": false,
+      "description": "牛牛视频",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%89%9B%E7%89%9B%E8%A7%86%E9%A2%91-com.idj.niuniu-1.0.10.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.guaziys",
+      "name": "瓜子影视",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "瓜子影视",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%93%9C%E5%AD%90%E5%BD%B1%E8%A7%86-com.idj.ext.guaziys-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.iduanju.novel.fanqie",
+      "name": "番茄小说",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "番茄小说",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4-com.iduanju.novel.fanqie-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.livehub",
+      "name": "直播聚合",
+      "version": "1.0.4",
+      "type": "video",
+      "adult": false,
+      "description": "直播聚合",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9B%B4%E6%92%AD%E8%81%9A%E5%90%88-com.idj.ext.livehub-1.0.4.idjplugin"
+    },
+    {
+      "id": "com.iduanju.video.kanju",
+      "name": "看剧AI",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "看剧AI",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9C%8B%E5%89%A7AI-com.iduanju.video.kanju-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.kanke",
+      "name": "看客",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "看客",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9C%8B%E5%AE%A2-com.idj.ext.kanke-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.aidj",
+      "name": "短剧AV",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "短剧AV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9F%AD%E5%89%A7AV-com.idj.ext.aidj-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.duanjuone",
+      "name": "短剧one",
+      "version": "1.0.15",
+      "type": "video",
+      "adult": false,
+      "description": "短剧one",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9F%AD%E5%89%A7one-com.idj.ext.duanjuone-1.0.15.idjplugin"
+    },
+    {
+      "id": "com.pojiaai.duanjujui",
+      "name": "短剧剧",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "短剧剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9F%AD%E5%89%A7%E5%89%A7-com.pojiaai.duanjujui-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.duanjuhe",
+      "name": "短剧合集",
+      "version": "1.0.15",
+      "type": "video",
+      "adult": false,
+      "description": "短剧合集",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9F%AD%E5%89%A7%E5%90%88%E9%9B%86-com.idj.ext.duanjuhe-1.0.15.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.aiduanju",
+      "name": "短剧大全",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "短剧大全",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9F%AD%E5%89%A7%E5%A4%A7%E5%85%A8-com.idj.ext.aiduanju-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.duanju84",
+      "name": "短剧巴士",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "短剧巴士",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9F%AD%E5%89%A7%E5%B7%B4%E5%A3%AB-com.idj.bundled.duanju84-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.djwo",
+      "name": "短剧窝",
+      "version": "1.0.18",
+      "type": "video",
+      "adult": false,
+      "description": "短剧窝",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9F%AD%E5%89%A7%E7%AA%9D-com.idj.ext.djwo-1.0.18.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.jinguoduanju",
+      "name": "禁果短剧",
+      "version": "1.3.16",
+      "type": "video",
+      "adult": false,
+      "description": "禁果短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%A6%81%E6%9E%9C%E7%9F%AD%E5%89%A7-com.idj.ext.jinguoduanju-1.3.16.idjplugin"
+    },
+    {
+      "id": "com.taozi.bbqqgg",
+      "name": "笔趣阁成人版",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "笔趣阁成人版",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%AC%94%E8%B6%A3%E9%98%81%E6%88%90%E4%BA%BA%E7%89%88-com.taozi.bbqqgg-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.diyibanzhu",
+      "name": "第一版主网",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "第一版主网",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%AC%AC%E4%B8%80%E7%89%88%E4%B8%BB%E7%BD%91-com.idj.diyibanzhu-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.jingxiange",
+      "name": "精仙阁",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": false,
+      "description": "精仙阁",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%B2%BE%E4%BB%99%E9%98%81-com.idj.ext.jingxiange-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.tangdou",
+      "name": "糖豆广场舞",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": false,
+      "description": "糖豆广场舞",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%B3%96%E8%B1%86%E5%B9%BF%E5%9C%BA%E8%88%9E-com.idj.ext.tangdou-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.nuomi",
+      "name": "糯米短剧",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "糯米短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%B3%AF%E7%B1%B3%E7%9F%AD%E5%89%A7-com.idj.bundled.nuomi-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.honglou",
+      "name": "红楼资源",
+      "version": "1.0.5",
+      "type": "video",
+      "adult": false,
+      "description": "红楼资源",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%BA%A2%E6%A5%BC%E8%B5%84%E6%BA%90-com.idj.ext.honglou-1.0.5.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.hongdoudj",
+      "name": "红豆短剧",
+      "version": "1.0.4",
+      "type": "video",
+      "adult": false,
+      "description": "红豆短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%BA%A2%E8%B1%86%E7%9F%AD%E5%89%A7-com.idj.ext.hongdoudj-1.0.4.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.lvguo",
+      "name": "绿果短剧",
+      "version": "1.0.4",
+      "type": "video",
+      "adult": false,
+      "description": "绿果短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%BB%BF%E6%9E%9C%E7%9F%AD%E5%89%A7-com.idj.ext.lvguo-1.0.4.idjplugin"
+    },
+    {
+      "id": "com.iduanju.music.netease",
+      "name": "网易云音乐",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "网易云音乐",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90-com.iduanju.music.netease-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.iduanju.hp.rouvideo",
+      "name": "肉视频",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "肉视频",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%82%89%E8%A7%86%E9%A2%91-com.iduanju.hp.rouvideo-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.book18",
+      "name": "色文网",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "色文网",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%89%B2%E6%96%87%E7%BD%91-com.idj.book18-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.seht",
+      "name": "色花堂",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "色花堂",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%89%B2%E8%8A%B1%E5%A0%82-com.idj.bundled.seht-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.setu",
+      "name": "色途",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "色途",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%89%B2%E9%80%94-com.idj.ext.setu-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.shaohuo.mangguo",
+      "name": "芒果短剧",
+      "version": "2.3.3",
+      "type": "video",
+      "adult": false,
+      "description": "芒果短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%8A%92%E6%9E%9C%E7%9F%AD%E5%89%A7-com.shaohuo.mangguo-2.3.3.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.caoliu",
+      "name": "草榴社区",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "草榴社区",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%8D%89%E6%A6%B4%E7%A4%BE%E5%8C%BA-com.idj.bundled.caoliu-1.0.13.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.lizhi",
+      "name": "荔枝短剧",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "荔枝短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%8D%94%E6%9E%9D%E7%9F%AD%E5%89%A7-com.idj.bundled.lizhi-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.lunmu",
+      "name": "蓝莓短剧",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "蓝莓短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%93%9D%E8%8E%93%E7%9F%AD%E5%89%A7-com.idj.ext.lunmu-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.zhizhuzhibo",
+      "name": "蜘蛛直播",
+      "version": "1.0.8",
+      "type": "video",
+      "adult": false,
+      "description": "蜘蛛直播",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%9C%98%E8%9B%9B%E7%9B%B4%E6%92%AD-com.idj.ext.zhizhuzhibo-1.0.8.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.mitao",
+      "name": "蜜桃视频",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "蜜桃视频",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%9C%9C%E6%A1%83%E8%A7%86%E9%A2%91-com.idj.bundled.mitao-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.xigua",
+      "name": "西瓜短剧",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "西瓜短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%A5%BF%E7%93%9C%E7%9F%AD%E5%89%A7-com.idj.bundled.xigua-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.xixizb",
+      "name": "西西直播",
+      "version": "1.0.5",
+      "type": "video",
+      "adult": false,
+      "description": "西西直播",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%A5%BF%E8%A5%BF%E7%9B%B4%E6%92%AD-com.idj.ext.xixizb-1.0.5.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.chaoduan",
+      "name": "超短剧",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "超短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%B6%85%E7%9F%AD%E5%89%A7-com.idj.ext.chaoduan-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.footballlive",
+      "name": "足球直播",
+      "version": "1.0.19",
+      "type": "video",
+      "adult": false,
+      "description": "足球直播",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%B6%B3%E7%90%83%E7%9B%B4%E6%92%AD-com.idj.bundled.footballlive-1.0.19.idjplugin"
+    },
+    {
+      "id": "com.iduanju.music.kugou",
+      "name": "酷狗音乐",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "酷狗音乐",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90-com.iduanju.music.kugou-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.yeguo",
+      "name": "野果",
+      "version": "1.2.22",
+      "type": "video",
+      "adult": false,
+      "description": "野果",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%87%8E%E6%9E%9C-com.idj.ext.yeguo-1.2.22.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.jinguo",
+      "name": "金果短剧",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "金果短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%87%91%E6%9E%9C%E7%9F%AD%E5%89%A7-com.idj.ext.jinguo-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.javrate",
+      "name": "鉴黄师",
+      "version": "1.1.3",
+      "type": "video",
+      "adult": false,
+      "description": "鉴黄师",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%89%B4%E9%BB%84%E5%B8%88-com.idj.bundled.javrate-1.1.3.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.hanxiaoquan",
+      "name": "韩小圈",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "韩小圈",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%9F%A9%E5%B0%8F%E5%9C%88-com.idj.bundled.hanxiaoquan-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.yinyuejuhe",
+      "name": "音乐聚合",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "音乐聚合",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%9F%B3%E4%B9%90%E8%81%9A%E5%90%88-com.idj.ext.yinyuejuhe-1.0.3.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.xiangjiao",
+      "name": "香蕉短剧",
+      "version": "1.0.15",
+      "type": "video",
+      "adult": false,
+      "description": "香蕉短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%A6%99%E8%95%89%E7%9F%AD%E5%89%A7-com.idj.bundled.xiangjiao-1.0.15.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.gqck",
+      "name": "高清仓库",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "高清仓库",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%AB%98%E6%B8%85%E4%BB%93%E5%BA%93-com.idj.ext.gqck-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.madou",
+      "name": "麻豆社",
+      "version": "1.0.22",
+      "type": "video",
+      "adult": false,
+      "description": "麻豆社",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BA%BB%E8%B1%86%E7%A4%BE-com.idj.ext.madou-1.0.22.idjplugin"
+    },
+    {
+      "id": "com.iduanju.huangguo",
+      "name": "黄果短剧",
+      "version": "1.1.33",
+      "type": "video",
+      "adult": false,
+      "description": "黄果短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BB%84%E6%9E%9C%E7%9F%AD%E5%89%A7-com.iduanju.huangguo-1.1.33.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.huangtao",
+      "name": "黄桃短剧",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": false,
+      "description": "黄桃短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BB%84%E6%A1%83%E7%9F%AD%E5%89%A7-com.idj.bundled.huangtao-1.0.12.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.huanghuo",
+      "name": "黄火短剧",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "黄火短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BB%84%E7%81%AB%E7%9F%AD%E5%89%A7-com.idj.bundled.huanghuo-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.huangguaduanju",
+      "name": "黄瓜短剧",
+      "version": "1.0.25",
+      "type": "video",
+      "adult": false,
+      "description": "黄瓜短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BB%84%E7%93%9C%E7%9F%AD%E5%89%A7-com.idj.bundled.huangguaduanju-1.0.25.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.hsck",
+      "name": "黄色仓库",
+      "version": "2.0.15",
+      "type": "video",
+      "adult": false,
+      "description": "黄色仓库",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BB%84%E8%89%B2%E4%BB%93%E5%BA%93-com.idj.ext.hsck-2.0.15.idjplugin"
+    },
+    {
+      "id": "com.iduanju.hp.huangdou",
+      "name": "黄豆短剧",
+      "version": "1.0.16",
+      "type": "video",
+      "adult": false,
+      "description": "黄豆短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BB%84%E8%B1%86%E7%9F%AD%E5%89%A7-com.iduanju.hp.huangdou-1.0.16.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.hl365",
+      "name": "黑料不打烊",
+      "version": "1.0.15",
+      "type": "video",
+      "adult": false,
+      "description": "黑料不打烊",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BB%91%E6%96%99%E4%B8%8D%E6%89%93%E7%83%8A-com.idj.ext.hl365-1.0.15.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.heitaodj",
+      "name": "黑桃短剧",
+      "version": "1.0.15",
+      "type": "video",
+      "adult": false,
+      "description": "黑桃短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BB%91%E6%A1%83%E7%9F%AD%E5%89%A7-com.idj.ext.heitaodj-1.0.15.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.nyku",
+      "name": "🍥女优库🍥",
+      "version": "1.0.28",
+      "type": "video",
+      "adult": false,
+      "description": "🍥女优库🍥",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%F0%9F%8D%A5%E5%A5%B3%E4%BC%98%E5%BA%93%F0%9F%8D%A5-com.idj.ext.nyku-1.0.28.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.yssm",
+      "name": "🔊🔞有声骚麦（修复）",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": false,
+      "description": "🔊🔞有声骚麦（修复）",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%F0%9F%94%8A%F0%9F%94%9E%E6%9C%89%E5%A3%B0%E9%AA%9A%E9%BA%A6%EF%BC%88%E4%BF%AE%E5%A4%8D%EF%BC%89-com.idj.ext.yssm-1.0.3.idjplugin"
+    },
+    {
+      "id": "tv.dbku.plugin",
+      "name": "独播库",
+      "version": "1.0.1",
+      "type": "video",
+      "adult": false,
+      "description": "独播库 dbku.tv · 电影/连续剧/综艺/动漫分类分页 · 在线搜索 · 多线路",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/packages/dbku.idjplugin"
+    },
+    {
+      "id": "app.tangxinvlog.plugin",
+      "name": "糖心Vlog",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "糖心Vlog · 精选与标签分类分页浏览、在线搜索（成人内容）",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/packages/tangxin.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.avdb",
+      "name": "AVDB",
+      "version": "1.0.18",
+      "type": "video",
+      "adult": false,
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\nAVDB：JavDB 镜像最新榜 + GetAV 播放（1080P），123AV 搜索与兜底​‌​‌​​​‌‌‌​‌‌​‌‌‌​​​‌​​‌‌​​‌‌​‌​‌​​​‌‌​‌‌‌‌‌‌‌‌‌",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/AVDB-com.idj.bundled.avdb-1.0.18.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.avjoy",
+      "name": "AVJOY",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\nAVJOY：日系 AV（中文字幕）；详情 /video/{数字id}/，播放页内嵌 <source> 的 mp4 直链（随机 vc* CDN 后缀，带 Referer 门禁、约 2 小时到期）。‌‌‌‌​‌​‌​‌​‌​‌‌​​​‌‌‌‌‌‌‌‌‌‌‌​​‌‌​‌‌​​‌‌‌‌‌‌​​‌​",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/AVJOY-com.idj.bundled.avjoy-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.hduanju",
+      "name": "H-短剧",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "H-短剧：AI短剧及情色自拍/无码推荐/AV明星/国产精品/探花/日本无码等24分类，搜索与在线播放。‌‌​​‌​​‌​‌‌​‌​​​​‌​‌​‌‌​‌​‌‌​‌‌‌​‌​​​‌​​​​​‌‌‌‌‌",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/H-%E7%9F%AD%E5%89%A7-com.idj.hduanju-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.idj.duoduodj",
+      "name": "多多短剧",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "多多短剧：全部最新/独家原创/博主专区/会员专区/魔改短剧/AI漫剧/真人短剧/厂牌专区/黑料吃瓜9分类，搜索，免费集在线播放。‌​​‌‌‌​‌​‌​‌‌‌​​​​‌‌​​​‌​​‌​‌​​​​‌​‌​‌‌​​‌‌‌‌​‌‌",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A4%9A%E5%A4%9A%E7%9F%AD%E5%89%A7-com.idj.duoduodj-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.juzhi4k",
+      "name": "橘汁视频",
+      "version": "1.0.1",
+      "type": "video",
+      "adult": false,
+      "description": "橘汁视频：短剧/AI短剧/电影/电视剧/动漫/综艺，自建4K与蓝光多线路在线播放。​​​​​‌​​‌‌‌‌​​​‌‌‌‌​‌​​‌​​‌​​​‌​​‌​‌​​​‌‌​​​‌​​‌",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%A9%98%E6%B1%81%E8%A7%86%E9%A2%91-com.idj.ext.juzhi4k-1.0.1.idjplugin"
+    },
+    {
+      "id": "com.iduanju.music.qishui",
+      "name": "汽水音乐",
+      "version": "1.0.17",
+      "type": "video",
+      "adult": false,
+      "description": "汽水音乐",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90-com.iduanju.music.qishui-1.0.17.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.qingfupo",
+      "name": "清纯富婆",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": false,
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n清纯富婆：15 分类成人视频，横幅推荐、分类分页、搜索，HLS 播放。‌‌​‌‌​​‌​​‌​‌​‌‌​‌‌​‌‌‌‌​‌‌​‌​​‌​‌‌‌​​‌‌​‌​‌​‌‌‌",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B8%85%E7%BA%AF%E5%AF%8C%E5%A9%86-com.idj.ext.qingfupo-1.0.2.idjplugin"
+    },
+    {
+      "id": "com.pojiaai.duanjutv",
+      "name": "短剧TV",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "短剧TV",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9F%AD%E5%89%A7TV-com.pojiaai.duanjutv-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.tangxin",
+      "name": "糖心Vlog",
+      "version": "1.0.14",
+      "type": "video",
+      "adult": false,
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n糖心Vlog：成人影片库（1749 部、91 位博主）；列表/分类/搜索走站内搜索索引 /search-index.json（最新在前，标签过滤、客户端分页 24 条/页）；新增「博主」分类（按片数排 91 位博主卡，点进看该博主全部视频）；详情 /videos/{16位hex}/，播放取 <video data-src> 的 t.5gcdn.xyz m3u8（AES-128 HLS，带视频页 Referer；封面 hash 与 m3u8 hash 相同可回落拼出）。‌​​‌​‌‌‌​‌‌‌​‌​​​​​​‌​‌‌​‌‌‌‌​‌‌​‌‌​​​​​​‌‌​​​​​",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%B3%96%E5%BF%83Vlog-com.idj.bundled.tangxin-1.0.14.idjplugin"
+    },
+    {
+      "id": "com.idj.txdrama",
+      "name": "糖心短剧",
+      "version": "1.0.6",
+      "type": "video",
+      "adult": false,
+      "description": "糖心短剧：AI短剧、AI漫剧、都市/古装/末世题材与糖心18+，免登录在线播放。​‌‌‌‌​‌​‌​‌​​‌‌‌‌​​​​​‌‌​​​‌‌‌​‌​​‌​​‌​‌​‌‌‌‌​​​",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%B3%96%E5%BF%83%E7%9F%AD%E5%89%A7-com.idj.txdrama-1.0.6.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.jinpaiys",
+      "name": "金牌影视",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": false,
+      "description": "金牌影视：短剧·最新/最热/高分、电影、电视剧、综艺、动漫，搜索，详情选集，三档清晰度在线播放。‌​​‌​​‌​​​‌​‌​​‌​‌‌​​‌​‌​‌‌​​​‌​‌​‌​‌‌‌​‌‌‌​​‌‌‌",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%87%91%E7%89%8C%E5%BD%B1%E8%A7%86-com.idj.ext.jinpaiys-1.0.0.idjplugin"
+    },
+    {
+      "id": "com.iduanju.hp.popkontv-shortvideo",
+      "name": "韩国Pop",
+      "version": "1.0.11",
+      "type": "video",
+      "adult": false,
+      "description": "韩国Pop",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%9F%A9%E5%9B%BDPop-com.iduanju.hp.popkontv-shortvideo-1.0.11.idjplugin"
+    },
+    {
+      "id": "com.iduanju.hp.rouvideo-drama",
+      "name": "肉短剧",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": false,
+      "description": "肉短剧",
+      "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%82%89%E7%9F%AD%E5%89%A7-com.iduanju.hp.rouvideo-drama-1.0.13.idjplugin"
+    }
+  ]
+}
